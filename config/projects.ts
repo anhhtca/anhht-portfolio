@@ -210,6 +210,59 @@ export const Projects: ProjectInterface[] = [
     },
   },
   {
+    id: "agribank-los-credit-profile",
+    companyName: "Agribank LOS Credit Profile",
+    type: "Professional",
+    category: ["Web Application", "Web Dev", "Automation"],
+    shortDescription:
+      "Cổng hồ sơ thẩm định và phê duyệt tín dụng pháp nhân tập trung (Agribank LOS) với 8 phân hệ nghiệp vụ, kho 35 tài liệu PDF chuẩn hóa (Nhóm A–I) và xuất đối soát Moody's AI.",
+    shortDescriptionVi:
+      "Cổng hồ sơ thẩm định và phê duyệt tín dụng pháp nhân tập trung (Agribank LOS) với 8 phân hệ nghiệp vụ, kho 35 tài liệu PDF chuẩn hóa (Nhóm A–I) và xuất đối soát Moody's AI.",
+    shortDescriptionEn:
+      "Centralized corporate credit appraisal and approval dossier portal (Agribank LOS) featuring 8 appraisal tabs, 35 standardized PDFs (Groups A–I), inline scan preview, and Moody's AI reconciliation exports.",
+    websiteLink: "https://agribanklos.github.io/LOSCreditProfile/",
+    githubLink: "https://github.com/agribanklos/LOSCreditProfile",
+    thumbnail: "",
+    techStack: [
+      "JavaScript",
+      "HTML 5",
+      "CSS 3",
+      "Python",
+      "JSON",
+      "Data Modeling",
+    ],
+    startDate: new Date(NaN),
+    endDate: new Date(NaN),
+    companyLogoImg: "/logo.png",
+    pagesInfoArr: [
+      {
+        title: "Giao diện thẩm định tín dụng pháp nhân 8 phân hệ",
+        description:
+          "Mô phỏng trọn vẹn quy trình thẩm định hồ sơ tín dụng vượt thẩm quyền từ thông tin pháp lý, báo cáo tài chính (PwC/KPMG), phương án sử dụng vốn, tài sản bảo đảm đến phê duyệt điều kiện vay và chuyển đổi linh hoạt giữa nhiều hồ sơ doanh nghiệp (Vietjet Air, Vinamilk).",
+        imgArr: [],
+      },
+      {
+        title: "Kho hồ sơ đính kèm (Nhóm A–I) & Xuất đối soát",
+        description:
+          "Tích hợp kho văn bản công bố thông tin gốc (HOSE, BCTC kiểm toán, ĐHĐCĐ) cùng các bộ hồ sơ scan nội bộ sinh tự động bằng Python, hỗ trợ xem PDF trực tiếp, tìm nhanh ⌘K, in tờ trình, xuất bảng đối soát Moody's AI (XLSX) và dữ liệu JSON.",
+        imgArr: [],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "Agribank LOS Credit Profile là cổng mô phỏng hệ thống thẩm định và phê duyệt tín dụng pháp nhân tập trung cho các hồ sơ vượt thẩm quyền, kết hợp dữ liệu công bố thông tin thực tế của doanh nghiệp niêm yết (Vietjet Air, Vinamilk) với bộ hồ sơ ngân hàng đầy đủ từ Nhóm A đến Nhóm I.",
+        "Toàn bộ chỉ tiêu tài chính, số hiệu văn bản, số trang và dung lượng trên giao diện web được chuẩn hóa và đối khớp 100% với 35 tệp PDF đính kèm cho mỗi hồ sơ (gồm 7 tài liệu gốc HOSE/PwC/KPMG/ĐHĐCĐ và 28 tệp scan nội bộ sinh tự động bằng Python), phục vụ trình diễn nghiệp vụ LOS cũng như kiểm thử OCR và đối soát AI (Moody's).",
+      ],
+      bullets: [
+        "8 phân hệ thẩm định chuyên sâu: Thông tin pháp lý, BCTC, Phương án vốn, Tài sản bảo đảm, Đề xuất vay, Thông tin bổ sung, Phê duyệt & Điều kiện, và Hồ sơ đính kèm (A–I)",
+        "Chuyển đổi tức thì giữa nhiều bộ hồ sơ doanh nghiệp (Vietjet Air - VJC, Vinamilk - VNM) qua bộ chọn hồ sơ và tham số URL",
+        "Xem trước PDF trực tiếp (Xem scan), tìm kiếm nhanh bằng phím tắt (⌘K / Ctrl+K) và in tờ trình thẩm định",
+        "Xuất bảng đối soát hồ sơ Moody's AI (XLSX) và dữ liệu cấu trúc JSON đồng bộ 100% với tài liệu gốc",
+        "Pipeline Python tự động tạo hồ sơ scan nội bộ kèm con dấu, chữ ký và đồng bộ metadata JSON/JS",
+      ],
+    },
+  },
+  {
     id: "agribank-community",
     companyName: "Agribank Community",
     type: "Personal",

@@ -310,6 +310,33 @@
             "thumbnail": ""
         },
         {
+            "slug": "agribank-los-credit-profile",
+            "name": "Agribank LOS Credit Profile",
+            "category": "Web Application",
+            "featured": false,
+            "status": "Production",
+            "description": "Cổng hồ sơ thẩm định và phê duyệt tín dụng pháp nhân tập trung (Agribank LOS) với 8 phân hệ nghiệp vụ, kho 35 tài liệu PDF chuẩn hóa (Nhóm A–I) và xuất đối soát Moody's AI.",
+            "highlights": [
+                "8 phân hệ thẩm định chuyên sâu từ thông tin pháp lý, BCTC, phương án vốn, tài sản bảo đảm đến phê duyệt và hồ sơ đính kèm (Nhóm A–I)",
+                "Chuyển đổi tức thì giữa nhiều bộ hồ sơ doanh nghiệp (Vietjet Air - VJC, Vinamilk - VNM)",
+                "Xem trước PDF trực tiếp (Xem scan), tìm kiếm nhanh (⌘K / Ctrl+K) và in tờ trình thẩm định",
+                "Xuất bảng đối soát Moody's AI (XLSX) và dữ liệu cấu trúc JSON đồng bộ 100% với tài liệu gốc",
+                "Pipeline Python tự động sinh bộ hồ sơ scan nội bộ có con dấu, chữ ký và đồng bộ metadata"
+            ],
+            "technologies": [
+                "JavaScript",
+                "HTML 5",
+                "CSS 3",
+                "Python",
+                "JSON",
+                "Data Modeling"
+            ],
+            "website": "https://agribanklos.github.io/LOSCreditProfile/",
+            "repository": "https://github.com/agribanklos/LOSCreditProfile",
+            "visibility": "Public",
+            "thumbnail": ""
+        },
+        {
             "slug": "agribank-community",
             "name": "Agribank Community",
             "category": "Web Application",
