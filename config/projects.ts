@@ -222,7 +222,7 @@ export const Projects: ProjectInterface[] = [
       "Centralized corporate credit appraisal and approval dossier portal (Agribank LOS) featuring 8 appraisal tabs, 35 standardized PDFs (Groups A–I), inline scan preview, and Moody's AI reconciliation exports.",
     websiteLink: "https://agribanklos.github.io/LOSCreditProfile/",
     githubLink: "https://github.com/agribanklos/LOSCreditProfile",
-    thumbnail: "",
+    thumbnail: "/projects/agribank-los-credit-profile/thumbnail.webp",
     techStack: [
       "JavaScript",
       "HTML 5",
@@ -233,7 +233,7 @@ export const Projects: ProjectInterface[] = [
     ],
     startDate: new Date(NaN),
     endDate: new Date(NaN),
-    companyLogoImg: "/logo.png",
+    companyLogoImg: "/projects/agribank-los-credit-profile/thumbnail.webp",
     pagesInfoArr: [
       {
         title: "Giao diện thẩm định tín dụng pháp nhân 8 phân hệ",
@@ -403,6 +403,60 @@ export const Projects: ProjectInterface[] = [
         "Encrypted Google Chrome Cloud Sync across devices",
         "100% client-side execution with zero ads, analytics, or tracking",
         "Full Manifest V3 compliance with modern shadcn-inspired interface",
+      ],
+    },
+  },
+  {
+    id: "sasanqua",
+    companyName: "Sasanqua",
+    type: "Personal",
+    category: ["Desktop Application", "Developer Platform", "Automation"],
+    shortDescription:
+      "Offline, keyboard-first desktop developer workbench (Tauri v2 & Rust) summoned via a Spotlight-style launcher with on-demand Smart Clipboard Detection, instant secret generation, and 9 built-in utilities.",
+    shortDescriptionVi:
+      "Bộ công cụ lập trình desktop 100% offline (Tauri v2 & Rust) mở nhanh kiểu Spotlight với nhận diện clipboard theo yêu cầu, tạo secret tức thì và 9 tiện ích tích hợp (bao gồm Disk & Dev Cleaner).",
+    shortDescriptionEn:
+      "Offline, keyboard-first desktop developer workbench (Tauri v2 & Rust) summoned via a Spotlight-style launcher with on-demand Smart Clipboard Detection, instant secret generation, and 9 built-in utilities.",
+    websiteLink: "https://getsasanqua.github.io/",
+    githubLink: "https://github.com/getsasanqua/sasanqua",
+    thumbnail: "/projects/sasanqua/thumbnail.webp",
+    techStack: [
+      "Tauri",
+      "Rust",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+    ],
+    startDate: new Date(NaN),
+    endDate: new Date(NaN),
+    companyLogoImg: "https://getsasanqua.github.io/sasanqua-logo.png",
+    pagesInfoArr: [
+      {
+        title: "Spotlight Launcher & On-Demand Smart Clipboard Detection",
+        description:
+          "Summoned from anywhere via global hotkeys to detect UUIDs, timestamps, cron expressions, hashes, or regex patterns strictly on demand—with zero background clipboard polling and instant OS-CSPRNG secret copy (jwt, api, pass, hex).",
+        imgArr: [],
+      },
+      {
+        title: "9 Offline Utilities & Native Rust Disk & Dev Cleaner",
+        description:
+          "Includes Unix Timestamp & Timezone, Cron Parser, UUID/ULID/NanoID, Password & Secret Generator, QR Code, Hash & HMAC (streaming large-file verification), Regex Tester, Text Diff (CodeMirror 6), and a parallel Rust cleaner for 17 dev cache ecosystems plus recursive node_modules / target / .venv scanning.",
+        imgArr: [],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "Sasanqua is an offline, keyboard-first desktop developer workbench built with Tauri v2, Rust, React, TypeScript, and Tailwind CSS. It starts as a compact Spotlight-style floating launcher and expands into a multi-tab workspace so developers can transform, inspect, and verify data without opening ad-heavy browser tabs or pasting sensitive tokens online.",
+        "Designed around privacy and native performance, Sasanqua never polls the clipboard in the background, requires no accounts or telemetry, and keeps active tool inputs strictly in RAM (cleared on quit). Currently available as a preview build for macOS (.dmg), with Windows and Linux packages on the roadmap.",
+      ],
+      bullets: [
+        "Two-tier Spotlight launcher expanding into a multi-tab workspace with pipe-to-tool output chaining",
+        "On-demand Smart Clipboard Detection via global hotkeys with zero background clipboard polling",
+        "Instant Spotlight Secret Copy (jwt, api, pass, hex) powered by native OS CSPRNG",
+        "Native Rust Disk & Dev Cleaner scanning 17 dev cache ecosystems (npm, pnpm, Cargo, Xcode, Homebrew, Gradle…) plus recursive node_modules / target / .venv cleanup with path guardrails",
+        "9 built-in offline tools: Timestamp, Cron Parser, UUID/ULID/NanoID, Password & Secret, QR Code, Hash & HMAC (large-file streaming), Regex Tester, Text Diff, and Disk & Dev Cleaner",
+        "100% offline and privacy-first: zero telemetry, zero cloud uploads, and RAM-only ephemeral inputs",
       ],
     },
   },

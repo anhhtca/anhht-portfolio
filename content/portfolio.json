@@ -334,7 +334,7 @@
             "website": "https://agribanklos.github.io/LOSCreditProfile/",
             "repository": "https://github.com/agribanklos/LOSCreditProfile",
             "visibility": "Public",
-            "thumbnail": ""
+            "thumbnail": "/projects/agribank-los-credit-profile/thumbnail.webp"
         },
         {
             "slug": "agribank-secintel",
@@ -415,6 +415,34 @@
             "repository": "https://github.com/anhhtz/smart-tab-cleaner-extension",
             "visibility": "Public",
             "thumbnail": "/smart-tab-cleaner-icon.png"
+        },
+        {
+            "slug": "sasanqua",
+            "name": "Sasanqua",
+            "category": "Desktop Application",
+            "featured": false,
+            "status": "Preview (macOS)",
+            "description": "Offline, keyboard-first desktop developer workbench (Tauri v2 & Rust) summoned via a Spotlight-style launcher with on-demand Smart Clipboard Detection, instant secret generation, and 9 built-in utilities.",
+            "highlights": [
+                "Two-tier Spotlight launcher expanding into a multi-tab workspace with pipe-to-tool output chaining",
+                "On-demand Smart Clipboard Detection via global hotkeys with zero background clipboard polling",
+                "Instant Spotlight Secret Copy (jwt, api, pass, hex) powered by native OS CSPRNG",
+                "Native Rust Disk & Dev Cleaner scanning 17 dev cache ecosystems plus recursive node_modules / target / .venv cleanup with path guardrails",
+                "9 built-in offline tools: Timestamp, Cron Parser, UUID/ULID/NanoID, Password & Secret, QR Code, Hash & HMAC, Regex Tester, Text Diff, and Disk & Dev Cleaner",
+                "100% offline and privacy-first: zero telemetry, zero accounts, and RAM-only ephemeral inputs (macOS preview available)"
+            ],
+            "technologies": [
+                "Tauri",
+                "Rust",
+                "React",
+                "TypeScript",
+                "Vite",
+                "Tailwind CSS"
+            ],
+            "website": "https://getsasanqua.github.io/",
+            "repository": "https://github.com/getsasanqua/sasanqua",
+            "visibility": "Public",
+            "thumbnail": "/projects/sasanqua/thumbnail.webp"
         }
     ],
     "experience": [

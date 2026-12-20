@@ -100,6 +100,9 @@ export type ValidSkills =
   | "n8n"
   | "Chrome Extension"
   | "Manifest V3"
+  | "Tauri"
+  | "Rust"
+  | "Vite"
   | "JSON";
 
 export type ValidCategory =
@@ -111,6 +114,7 @@ export type ValidCategory =
   | "Mobile Dev"
   | "3D Modeling"
   | "Web Application"
+  | "Desktop Application"
   | "Developer Platform"
   | "AI Engineering"
   | "Automation"
