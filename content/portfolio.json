@@ -337,6 +337,33 @@
             "thumbnail": ""
         },
         {
+            "slug": "agribank-secintel",
+            "name": "Agribank SecIntel",
+            "category": "Web Application",
+            "featured": false,
+            "status": "Production",
+            "description": "Bản tin tình báo an ninh thông tin chuyên ngành Tài chính – Ngân hàng, tổng hợp trực tiếp từ 27 nguồn RSS, tự động phân loại ưu tiên Việt Nam, trích xuất CVE và đánh giá tác động nghiệp vụ.",
+            "highlights": [
+                "Tổng hợp trực tiếp 27 nguồn RSS an ninh mạng & tài chính (Việt Nam, Châu Á – TBD, Toàn cầu) với cơ chế làm mới tức thì",
+                "Phân loại tự động theo 4 nhóm chủ đề (Lỗ hổng & Zero-day, APT & Ransomware, Gian lận & Thanh toán, NHNN & Tuân thủ) và 4 cấp độ nghiêm trọng",
+                "Trích xuất mã CVE, tín hiệu nhận diện và tự động gắn ghi chú đánh giá tác động Tài chính – Ngân hàng",
+                "Trình đọc bài viết tích hợp ngay trong ứng dụng kèm tin liên quan và phím tắt thao tác nhanh (/, ←/→, P, M, Esc)",
+                "Hỗ trợ chuyển đổi chế độ Thẻ tin / Danh sách, lưu trạng thái Đã đọc / Đã ghim và giao diện Ca đêm tối ưu cho giám sát SOC"
+            ],
+            "technologies": [
+                "Next.js",
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "REST APIs",
+                "Vercel"
+            ],
+            "website": "https://security.anhht.me/",
+            "repository": "",
+            "visibility": "Public",
+            "thumbnail": "https://security.anhht.me/opengraph-image"
+        },
+        {
             "slug": "agribank-community",
             "name": "Agribank Community",
             "category": "Web Application",

@@ -263,6 +263,58 @@ export const Projects: ProjectInterface[] = [
     },
   },
   {
+    id: "agribank-secintel",
+    companyName: "Agribank SecIntel",
+    type: "Professional",
+    category: ["Web Application", "Full Stack", "Automation"],
+    shortDescription:
+      "Bản tin tình báo an ninh thông tin chuyên ngành Tài chính – Ngân hàng, tổng hợp trực tiếp từ 27 nguồn RSS, tự động phân loại ưu tiên Việt Nam, trích xuất CVE và đánh giá tác động nghiệp vụ.",
+    shortDescriptionVi:
+      "Bản tin tình báo an ninh thông tin chuyên ngành Tài chính – Ngân hàng, tổng hợp trực tiếp từ 27 nguồn RSS, tự động phân loại ưu tiên Việt Nam, trích xuất CVE và đánh giá tác động nghiệp vụ.",
+    shortDescriptionEn:
+      "Financial & banking cybersecurity threat intelligence workbench aggregating 27 live RSS feeds with Vietnam-first prioritization, automated severity/topic triage, CVE extraction, and banking impact assessments.",
+    websiteLink: "https://security.anhht.me/",
+    thumbnail: "https://security.anhht.me/opengraph-image",
+    techStack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "REST APIs",
+      "Vercel",
+    ],
+    startDate: new Date(NaN),
+    endDate: new Date(NaN),
+    companyLogoImg: "https://security.anhht.me/apple-icon",
+    pagesInfoArr: [
+      {
+        title: "Bản tin Tình báo Bảo mật & Phân loại Ưu tiên (P1–P3)",
+        description:
+          "Tổng hợp trực tiếp từ 27 nguồn tin an ninh mạng và tài chính trong nước lẫn quốc tế, phân tầng ưu tiên P1 Việt Nam (NHNN & ngân hàng nội địa), P2 Châu Á – TBD và P3 Toàn cầu theo chủ đề (Zero-day/CVE, APT & Ransomware, Gian lận thanh toán, NHNN & Tuân thủ) và 4 mức độ nghiêm trọng.",
+        imgArr: [],
+      },
+      {
+        title: "Trình đọc chi tiết tích hợp & Quy trình trực ca SOC",
+        description:
+          "Trích xuất nội dung bài viết sạch ngay trong ứng dụng kèm đánh giá tác động Tài chính – Ngân hàng, tín hiệu nhận diện CVE, điều hướng bàn phím (/, ←/→, P, M, Esc), ghim tin, đánh dấu đã đọc và chế độ giao diện Ca đêm chuyên dụng.",
+        imgArr: [],
+      },
+    ],
+    descriptionDetails: {
+      paragraphs: [
+        "Agribank SecIntel là nền tảng bản tin tình báo an ninh thông tin (Threat Intelligence Briefing & Triage Workbench) được thiết kế chuyên biệt cho đội ngũ An ninh thông tin và vận hành SOC trong lĩnh vực Tài chính – Ngân hàng tại Việt Nam.",
+        "Hệ thống tự động thu thập và chuẩn hóa nguồn tin RSS trực tiếp từ 27 nguồn uy tín trong nước và quốc tế, sắp xếp theo mức độ ưu tiên nghiệp vụ Việt Nam, trích xuất mã lỗ hổng CVE cùng từ khóa cảnh báo và bổ sung nhận định tác động Tài chính – Ngân hàng cho từng bản tin.",
+      ],
+      bullets: [
+        "Tổng hợp trực tiếp 27 nguồn RSS an ninh mạng & tài chính (Việt Nam, Châu Á – TBD, Toàn cầu) với cơ chế làm mới tức thì",
+        "Phân loại tự động theo 4 nhóm chủ đề (Lỗ hổng & Zero-day, APT & Ransomware, Gian lận & Thanh toán, NHNN & Tuân thủ) và 4 cấp độ nghiêm trọng",
+        "Trích xuất mã CVE, tín hiệu nhận diện và tự động gắn ghi chú đánh giá tác động Tài chính – Ngân hàng",
+        "Trình đọc bài viết tích hợp ngay trong ứng dụng kèm tin liên quan và phím tắt thao tác nhanh (/, ←/→, P, M, Esc)",
+        "Hỗ trợ chuyển đổi chế độ Thẻ tin / Danh sách, lưu trạng thái Đã đọc / Đã ghim và giao diện Ca đêm tối ưu cho giám sát SOC",
+      ],
+    },
+  },
+  {
     id: "agribank-community",
     companyName: "Agribank Community",
     type: "Personal",
